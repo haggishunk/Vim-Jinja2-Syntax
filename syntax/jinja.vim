@@ -34,7 +34,7 @@ if g:jinja_syntax_html
     so <sfile>:p:h/html.vim
   else
     let ext = expand('%:e')
-    if ext !~ 'htm\|nunj|jinja\|j2' &&
+    if ext !~ 'htm\|nunj\|jinja\|j2' &&
           \ findfile(ext . '.vim', $VIMRUNTIME . '/syntax') != ''
       execute 'runtime! syntax/' . ext . '.vim'
     else
